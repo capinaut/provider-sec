@@ -8,7 +8,7 @@ The free reference Data Provider for US SEC EDGAR data. It is an MCP server impl
 
 Capinaut SEC is an independent open-source project. It is not affiliated with, endorsed by or licensed by the U.S. Securities and Exchange Commission. EDGAR® is a registered trademark of the SEC; this project uses the name only to describe where its data comes from.
 
-Status: 0.1.0, the first implementation. Apache-2.0.
+Status: 0.1.0, the first implementation. Apache-2.0. Part of [Capinaut](https://capinaut.com).
 
 ## Install and run
 
